@@ -29,7 +29,7 @@
 Cybersecurity student focused on offensive security.
 
 Areas:
-  - Web Application Security & Recon
+  - Web Application Security 
   - Cryptography & Reverse Engineering
   - Linux Administration & Scripting
   - C & Low-Level Fundamentals
